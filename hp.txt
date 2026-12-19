@@ -103,6 +103,23 @@ proxies:
     sni: chess.com
     network: h2
 
+  - name: "⚡️A-hamedp71-4⚡️"
+    type: masque
+    server: 162.159.198.243
+    port: 8095
+    private-key: MHcCAQEEIKjiYOv30tysYl+WtfTOcDIYEr0+eIZu/cz7OBuZHspPoAoGCCqGSM49AwEHoUQDQgAEH9JEqv9/sXhiXIx/2xmXldOKLDvuMkSX5QUdFqU9ElE34cSdxvMaR5SOTPQmHUJgevHqQn2Rc0hk7wSOjtZeqg==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8671:66cf:766a:ff6b:3fa1
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: chatgpt.com
+    network: h2
+
   - name: 1 · Domain
     type: vless
     server: coughed-gongs.freevideochats.org
